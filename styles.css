@@ -1,0 +1,89 @@
+/* Estilos CSS Minimalistas */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #ffffff; /* Fondo blanco limpio */
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+    background-color: #f8f9fa; /* Un blanco muy suave para el contenedor */
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); /* Sombra muy sutil */
+}
+
+h1 {
+    color: #343a40;
+    margin-bottom: 25px;
+    font-size: 1.5em;
+    font-weight: 300; /* Fuente más ligera */
+}
+
+/* 1. RESULTADO (ARRIBA) */
+#resultado {
+    margin-bottom: 40px; 
+    padding: 15px 25px;
+    font-size: 2.2em; /* Nombre más grande */
+    font-weight: 600; 
+    color: #495057; /* Texto en gris oscuro */
+    min-height: 60px; 
+    text-align: center;
+    border: 1px solid #dee2e6; /* Borde muy fino y claro */
+    border-radius: 6px;
+    width: 400px;
+    background-color: #ffffff;
+    transition: all 0.3s ease-in-out;
+}
+
+/* 2. CONTADOR (MEDIO) */
+#contador {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 0.9em;
+    color: #868e96; /* Gris más claro */
+}
+
+#cantidadRestante {
+    font-weight: 600;
+    color: #fa5252; /* Rojo discreto */
+}
+
+/* 3. BOTÓN (ABAJO) */
+#mostrarNombre {
+    padding: 12px 30px;
+    font-size: 1.1em;
+    cursor: pointer;
+    background-color: #000000; /* Botón negro */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+#mostrarNombre:hover {
+    background-color: #495057; /* Gris oscuro al pasar el ratón */
+}
+
+#mostrarNombre:active {
+    transform: translateY(1px);
+}
+
+#mostrarNombre:disabled {
+    background-color: #ced4da; 
+    cursor: not-allowed;
+}
+
+#mensajeFinal {
+    margin-top: 25px;
+    font-size: 1.2em;
+    color: #495057;
+    font-weight: 500;
+}
